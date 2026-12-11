@@ -13,7 +13,7 @@ window.I18N = {
     invite_title: "शुभ विवाहक निमंत्रण", invite_lead1: "परमपिता परमेश्वरक असीम अनुकम्पासँ",
     shri: "श्री", sushri: "सुश्री", invite_lead2: "क शुभ विवाहक मंगल अवसर उपस्थित भेल अछि।",
     invite_body: "एहि पावन अवसर पर अहाँ सपरिवार सादर आमंत्रित छी। अहाँक गरिमामयी उपस्थिति आ शुभाशीषसँ ई मंगल कार्य सम्पन्न हो, यैह हमर सभक हार्दिक कामना अछि।",
-    invite_from: "विनीत — चौधरी आ पाठक परिवार",
+    invite_from: "विनीत — समस्त चौधरी परिवार",
     fam_eyebrow: "वर आ कनियाँ", fam_title: "वर-कनियाँक परिचय", role_groom: "वर", role_bride: "कनियाँ",
     couple_msg: "दू हृदय, दू परिवार आ एक नव जीवन...<br>अहाँ सभक आशीर्वादसँ<br>हम सभ अपन नव यात्राक शुभारम्भ करए जा रहल छी।",
     ev_eyebrow: "मंगल आयोजन", ev_title: "शुभ विवाह समारोह", ev_main: "शुभ विवाह", ev_venue_h: "समारोह स्थल",
@@ -35,6 +35,7 @@ window.I18N = {
     con_lead: "कोनो जानकारी लेल निःसंकोच सम्पर्क करू", call: "कॉल करू",
     bless_title: "अहाँक स्नेह आ आशीर्वाद हमर सभक सबसँ पैघ खुशी अछि।",
     bless_sub: "कृपया वर-कनियाँकेँ अपन आशीर्वाद दिअ।",
+    bal_h: "बाल आग्रह", bal_msg: "रौनक होएत सभक चेहरा पर, जखन अहाँ हमर मामा जीक विवाहमे आएब,<br>खुशीक शुभ अवसर पर मिलि-जुलि कऽ, नाचू गाउ धूम मचाउ।", bal_name: "— श्रीनिका",
     foot_from: "सप्रेम — दुनू परिवार",  },
 
   en: {
@@ -46,7 +47,7 @@ window.I18N = {
     invite_title: "Wedding Invitation", invite_lead1: "By the infinite grace of the Almighty",
     shri: "", sushri: "", invite_lead2: "are delighted to announce their auspicious wedding.",
     invite_body: "You and your family are warmly invited to grace this sacred occasion. Your presence and blessings will make our celebration complete.",
-    invite_from: "With warm regards — the Chaudhary & Pathak families",
+    invite_from: "With warm regards — the entire Chaudhary family",
     fam_eyebrow: "The Bride & Groom", fam_title: "Meet the Couple", role_groom: "Groom", role_bride: "Bride",
     couple_msg: "Two hearts, two families and one new life…<br>with all your blessings<br>we begin our journey together.",
     ev_eyebrow: "Auspicious Celebrations", ev_title: "Wedding Ceremony", ev_main: "The Wedding", ev_venue_h: "Venue",
@@ -68,5 +69,8 @@ window.I18N = {
     con_lead: "Please feel free to call us for any information", call: "Call",
     bless_title: "Your love and blessings are our greatest joy.",
     bless_sub: "Please shower the couple with your blessings.",
+    darshan_h: "Eagerly Awaiting Your Presence",
+    darshan_names: "Shri Khelanand Chaudhary, Shri Yoganand Chaudhary<br>Shri Durganand Chaudhary, Shri Devtanand Chaudhary<br>Shri Brahmanand Chaudhary, Shri Anjan Chaudhary<br>Ranjan Chaudhary, Chandan Chaudhary, Gautam Chaudhary<br>Amit Chaudhary, Abhijit Chaudhary",
+    bal_h: "A Little One's Request", bal_msg: "Every face will glow when you come to my Mama ji's wedding,<br>on this happy, auspicious day let's all dance, sing and celebrate together!", bal_name: "— Shreenika",
     foot_from: "With love — both families",  }
 };

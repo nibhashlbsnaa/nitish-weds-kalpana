@@ -304,6 +304,8 @@ html:not(.js) .gate { display: none; }
   border-block: 1.5px dashed var(--gold);
 }
 .invite-from { font-family: var(--f-serif); font-style: italic; color: var(--ink-soft); margin-top: 18px; }
+.darshan { margin-top: 22px; font-family: var(--f-serif); color: var(--ink); line-height: 1.8; }
+.darshan h3 { font-family: var(--f-display); font-weight: 400; color: var(--maroon); font-size: clamp(1.2rem, 4.5vw, 1.5rem); }
 
 /* ---------- Families ---------- */
 .family-grid { display: grid; gap: 22px; align-items: stretch; }
@@ -469,6 +471,10 @@ html[lang="en"] .person-en { display: none; } /* English mode already shows the 
   display: flex; align-items: center; justify-content: center; gap: .25em; flex-wrap: wrap; margin-top: 22px;
   font-family: var(--f-display); color: var(--maroon); font-size: clamp(2.3rem, 10vw, 3.8rem); line-height: 1.3;
 }
+
+.bal-agrah { margin: 32px auto 0; max-width: 42ch; line-height: 1.8; padding: 18px 20px; border: 2px dashed var(--vermilion-text); border-radius: 14px; font-family: var(--f-serif); color: var(--maroon); }
+.bal-agrah h3 { font-family: var(--f-display); font-weight: 400; color: var(--vermilion-text); font-size: clamp(1.3rem, 5vw, 1.7rem); }
+.bal-agrah .bal-name { margin-top: 8px; font-weight: 600; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--maroon-deep); color: var(--ivory); text-align: center; }
