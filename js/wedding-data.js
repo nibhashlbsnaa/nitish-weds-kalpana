@@ -25,7 +25,7 @@ window.WEDDING = {
     hindiName: "कल्पना पाठक",
     relation: "सुपुत्री",
     father: "श्री अजय पाठक",
-    mother: "श्रीमती सुनन्या पाठक",
+    mother: "श्रीमती सुनयना पाठक",
     address: "A-56 Gali No-3, Jaitpur Extn, Near Gurudwara, Badarpur, New Delhi - 110044",
     addressLines: ["A-56, Gali No. 3,", "Jaitpur Extension, Near Gurudwara,", "Badarpur, New Delhi - 110044"]
   },
@@ -47,10 +47,8 @@ window.WEDDING = {
   // Ceremony cards. Set `time` (e.g. "सायं 7:00 बजे") once confirmed; null shows "शीघ्र सूचित किया जाएगा".
   // `icon` is one of: peacock, lotus, kalash, fish, paan, sun, moon, diya.
   events: [
-    { title: "बारात स्वागत", description: "वर पक्ष एवं बारातियों का पारम्परिक स्वागत", time: null, icon: "peacock" },
-    { title: "वरमाला", description: "वर-वधू द्वारा एक-दूसरे को जयमाला पहनाने की मंगल रस्म", time: null, icon: "lotus" },
-    { title: "शुभ विवाह", description: "अग्नि को साक्षी मानकर पवित्र विवाह संस्कार", time: null, icon: "kalash" },
-    { title: "आशीर्वाद समारोह", description: "नवदम्पति को बड़ों एवं प्रियजनों का आशीर्वाद", time: null, icon: "fish" }
+    { title: "बारात प्रस्थान", description: "बारात हमारे निवास से विवाह स्थल के लिए प्रस्थान करेगी", time: "सायं 7:00 बजे", icon: "peacock" },
+    { title: "शुभ विवाह", description: "Ojas Garden, Hari Nagar-Badarpur, Delhi", time: "शुभ लग्नानुसार", icon: "kalash" }
   ],
 
   // Add a name to any contact (e.g. name: "श्री देवतानन्द चौधरी") and it shows on the card.
@@ -91,10 +89,8 @@ window.WEDDING = {
     mai: {
       wedding: { dateFullHi: "सोम दिन, 15 फरवरी 2027" },
       events: [
-        { title: "बरियातीक स्वागत", description: "वर पक्ष आ बरियातीक पारम्परिक स्वागत" },
-        { title: "वरमाला", description: "वर-कनियाँ द्वारा एक-दोसराकेँ जयमाला पहिरएबाक मंगल रस्म" },
-        { title: "शुभ विवाह", description: "अग्निकेँ साक्षी मानि पवित्र विवाह संस्कार" },
-        { title: "आशीर्वाद समारोह", description: "नवदम्पतिकेँ बड़-बुजुर्ग आ प्रियजनक आशीर्वाद" }
+        { title: "बरियातीक प्रस्थान", description: "बरियाती हमर निवाससँ विवाह स्थल लेल प्रस्थान करत", time: "साँझ 7:00 बजे" },
+        { title: "शुभ विवाह", time: "शुभ लग्नानुसार" }
       ],
       text: {
         timePending: "समय शीघ्र सूचित कएल जाएत",
@@ -105,13 +101,11 @@ window.WEDDING = {
     en: {
       couple: { groomShortHi: "Nitish", brideShortHi: "Kalpana" },
       groom: { hindiName: "Nitish Chaudhary", relation: "Son of", father: "Shri Devtanand Chaudhary", mother: "Smt. Punita Chaudhary" },
-      bride: { hindiName: "Kalpana Pathak", relation: "Daughter of", father: "Shri Ajay Pathak", mother: "Smt. Sunanya Pathak" },
+      bride: { hindiName: "Kalpana Pathak", relation: "Daughter of", father: "Shri Ajay Pathak", mother: "Smt. Sunayana Pathak" },
       wedding: { dateHi: "15 February 2027", dateFullHi: "Monday, 15 February 2027" },
       events: [
-        { title: "Baraat Swagat", description: "Traditional welcome of the groom's family and baraat" },
-        { title: "Varmala", description: "The bride and groom exchange garlands" },
-        { title: "Shubh Vivah", description: "The sacred wedding rites, with the holy fire as witness" },
-        { title: "Ashirwad Samaroh", description: "Elders and loved ones bless the newly-weds" }
+        { title: "Departure of Baraat", description: "The Baraat will depart from our residence for the wedding venue", time: "7:00 PM" },
+        { title: "Shubh Vivah", time: "As per Shubh Lagna" }
       ],
       music: { songTitle: "Mangalmay Din Aaju He · Kumkum Mishra" },
       invitationCard: { alt: "Wedding invitation card of Nitish Chaudhary and Kalpana Pathak" },
